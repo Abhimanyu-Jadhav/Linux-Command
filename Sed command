@@ -1,0 +1,33 @@
+
+================ SED command =====================================
+
+- SED stand for stream editor.
+- we can do operation like insertion , deletion , search and replace.
+
+
+Use cases-- Data.txt
+==========================
+Roll_no  Name  mark
+1		Abhi	10
+2 		Rupesh	20
+3 		Sarkar	30
+4 		Niks 	40
+5 		Sandip	50
+
+
+1. Replace Abhi to Vaibhav
+--> sed 's/Abhi/Vaibhav' Data.txt
+
+Roll_no  Name  mark
+1		Vaibhav	10
+2 		Rupesh	20
+3 		Sarkar	30
+4 		Niks 	40
+5 		Sandip	50
+========================================================================
+
+2. 
+ 
+
+
+
